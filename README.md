@@ -1,31 +1,28 @@
-# Advanced Arabic Text Editing System
+# Arabic Text Editing System
 
-## Overview
+A web-based editing and review system designed for Arabic books and documents that require precise handling of text corrections and diacritics (Tashkeel).
 
-This system is an advanced solution for editing Arabic texts with full support for Tashkeel (diacritics) and chained approvals. It is specifically designed for Arabic books that require high precision in editing and review.
+## Features
+- Character-level tracking of edits and suggestions
+- Separate handling of Arabic letters and diacritics
+- Text insertion, deletion and correction
+- Sequential review and approval of proposed changes
+- Visual comparison of original and modified text
+- Right-to-left Arabic rendering and text interaction
 
-## Key Features
+## Architecture
+Built with Next.js and TypeScript. The application separates text state and change management from rendering, suggestion visualization and document comparison. A structured change payload supports integration with a backend API.
 
-### 🎯 Character-Level Accuracy
-- Track each character separately with a unique ID
-- Full support for Tashkeel (vowels) as separate elements
-- Track the exact positions of each change
+## Running locally
 
-### 🔄 Chained Approval System
-- Possibility of multiple suggestions for the same character
-- Approve changes sequentially
-- Automatic update of pending suggestions based on approved changes
+```bash
+git clone https://github.com/oussamadhraief/change.git
+cd change
+pnpm install
+pnpm dev
+```
 
-### 📝 Supported Change Types
-- **Tashkeel**: Add or modify diacritics (Fatha, Kasra, Damma, etc.)
-- **Main Characters**: Change Arabic letters
-- **Insertion**: Add new texts
-- **Deletion**: Remove existing texts
-
-### 🌐 Full Arabic Language Support
-- Right-to-left (RTL) text direction
-- High-quality Arabic fonts
-- Special handling for connected words
+Open http://localhost:3000/demo to explore the editing interface.
 
 ## How to Use
 
