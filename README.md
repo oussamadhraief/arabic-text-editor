@@ -191,3 +191,13 @@ If you encounter any issues or have questions, please:
 ---
 
 **Note**: This system is designed to work in the browser and does not require data storage on a backend server. All operations are performed on the front end to ensure speed and security.
+
+## Screenshots
+
+The built-in demo showing the editor, line-based diff and review workflow with a synthetic change request.
+
+![Arabic document editor](docs/screenshots/arabic-editor.png)
+
+![Line-based text differences](docs/screenshots/arabic-diff-panel.png)
+
+![Change review and approval](docs/screenshots/arabic-approval-panel.png)
