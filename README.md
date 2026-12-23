@@ -22,7 +22,11 @@ pnpm install
 pnpm dev
 ```
 
-Open http://localhost:3000/demo to explore the editing interface.
+Open http://localhost:3000/ to explore the editing interface.
+
+## Verification
+
+Install from the committed lockfile with `pnpm install --frozen-lockfile --ignore-scripts`, then check types with `pnpm exec tsc --noEmit`. GitHub Actions runs the same type check on pushes and pull requests.
 
 ## How to Use
 
@@ -117,7 +121,7 @@ interface ChangeRequestPayload {
 ### Installation
 ```bash
 # Clone the project
-git clone <repository-url>
+git clone https://github.com/oussamadhraief/arabic-text-editor.git
 cd arabic-text-editor
 
 # Install dependencies
@@ -130,7 +134,7 @@ pnpm dev
 ### Access
 - Home page: `http://localhost:3000`
 - Create Changes page: `http://localhost:3000/create-changes`
-- Demo: `http://localhost:3000/demo`
+- Demo: `http://localhost:3000/`
 
 ## Customization
 
