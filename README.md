@@ -16,8 +16,8 @@ Built with Next.js and TypeScript. The application separates text state and chan
 ## Running locally
 
 ```bash
-git clone https://github.com/oussamadhraief/change.git
-cd change
+git clone https://github.com/oussamadhraief/arabic-text-editor.git
+cd arabic-text-editor
 pnpm install
 pnpm dev
 ```
@@ -118,7 +118,7 @@ interface ChangeRequestPayload {
 ```bash
 # Clone the project
 git clone <repository-url>
-cd change
+cd arabic-text-editor
 
 # Install dependencies
 pnpm install
